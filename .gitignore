@@ -1,3 +1,12 @@
+*.gif
+output/full_animated/*
+
+asm_offsets.h
+asm_offsets.s
+simple-ray-tracer
+src/external/*
+libspng/
+
 # Prerequisites
 *.d
 
