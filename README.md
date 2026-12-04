@@ -21,7 +21,7 @@ I also included a simple depth-of-field filter which is not physically based and
 
 ![High angle](output/full_high_angle/00000/filtered_image.png)
 
-https://github.com/user-attachments/assets/1b8fc211-4b97-460d-b761-b2ec7dfefd1a
+https://github.com/user-attachments/assets/0a4f24b4-d3e4-4d06-9828-18f1d4a1baa4
 
 ## Ideas for the future
 
